@@ -30,7 +30,9 @@ This prototype runs on a frozen prerelease stack. Do not upgrade these without a
 | `@automerge/automerge-repo-storage-indexeddb` | `2.6.0-subduction.40` | Must cascade with repo pin |
 | `vite-plugin-wasm` | `^3.6.0` | Required for Automerge WASM |
 
-All five `@automerge/*` packages must stay in lockstep at `2.6.0-subduction.40`. The Keyhive adapter (`0.5.0-alpha.1`) is the only actively maintained artifact wrapping this stack.
+All five `@automerge/*` packages must stay in lockstep at `2.6.0-subduction.40`.
+
+**Upstream status, 2026-12-01.** This prototype stays frozen at the pins above as a record of what was run. Upstream has moved on: the Keyhive adapter is published at `0.8.0-alpha.1` on `automerge-repo` `2.6.0-subduction.49`, and `automerge-repo` 3.0 is in beta with a different backend and no migration path from this line yet. I have not ported this prototype and don't plan to until a Keyhive adapter for 3.0 is published.
 
 ## Relay Status
 

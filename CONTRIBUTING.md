@@ -74,13 +74,12 @@ Changes touching any of the following are **automatically Critical**, regardless
 
 - Any change to the pinned Automerge/Keyhive/Subduction stack in `package.json` or `package-lock.json`. These packages are frozen pre-releases; a version change is a Critical change requiring a boundary-questions answer and a rationale for departing from the pin.
 
-  Current pins (read from `package.json` at `c2a11ab`):
+  Current pins (read from `keyhive-employment-seam/package-lock.json` at `fb05ea1`):
 
   | Package | Version |
   |---|---|
   | `@automerge/automerge-repo` | `2.6.0-subduction.40` |
-  | `@automerge/automerge-repo-keyhive` | `0.4.0-alpha.sub.4` |
-  | `@jtfmumm/patchwork-standalone-frame` | `0.7.0` |
+  | `@automerge/automerge-repo-keyhive` | `0.5.0-alpha.1` |
 
 **Governance configuration**
 
